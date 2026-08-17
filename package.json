@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/grigorevrodion-lab/defender-game.git"
+    "url": "git+https://github.com/MrRodionGrigorev/defender-game.git"
   },
   "keywords": [
     "game"
@@ -16,7 +16,7 @@
   "author": "Rodion",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/grigorevrodion-lab/defender-game/issues"
+    "url": "https://github.com/MrRodionGrigorev/defender-game/issues"
   },
-  "homepage": "https://github.com/grigorevrodion-lab/defender-game#readme"
+  "homepage": "https://github.com/MrRodionGrigorev/defender-game#readme"
 }
